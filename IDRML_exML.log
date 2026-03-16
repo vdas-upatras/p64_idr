@@ -1,0 +1,1146 @@
+nohup: ignoring input
+Using device: cpu
+Grid       : 512 × 32 × 32  (shape fixed across all systems)
+Voxel X ref: 0.977 nm  |  YZ voxel varies 0.4-0.6 nm (23–38 nm box range)
+Computing condensation labels from density profiles...
+Proteins:   0%|          | 0/7 [00:00<?, ?it/s]
+BRCA1:   0%|          | 0/23 [00:00<?, ?it/s][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 355104.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:   4%|▍         | 1/23 [00:07<02:40,  7.31s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 356724.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:   9%|▊         | 2/23 [00:15<02:40,  7.64s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 390124.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:  13%|█▎        | 3/23 [00:22<02:30,  7.50s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 363264.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:  17%|█▋        | 4/23 [00:29<02:20,  7.40s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 363154.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:  22%|██▏       | 5/23 [00:37<02:12,  7.37s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 363089.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:  26%|██▌       | 6/23 [00:44<02:03,  7.24s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 391349.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:  30%|███       | 7/23 [00:51<01:56,  7.25s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 362912.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:  35%|███▍      | 8/23 [00:58<01:49,  7.32s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 390452.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:  39%|███▉      | 9/23 [01:07<01:46,  7.61s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 362906.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:  43%|████▎     | 10/23 [01:14<01:37,  7.50s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 390446.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:  48%|████▊     | 11/23 [01:21<01:30,  7.54s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 641404.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:  52%|█████▏    | 12/23 [01:30<01:24,  7.72s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 643024.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:  57%|█████▋    | 13/23 [01:38<01:19,  7.92s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 497904.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:  61%|██████    | 14/23 [01:46<01:11,  7.91s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 500244.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:  65%|██████▌   | 15/23 [01:53<01:02,  7.83s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 216388.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:  70%|██████▉   | 16/23 [02:03<00:59,  8.45s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 218728.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:  74%|███████▍  | 17/23 [02:13<00:52,  8.68s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 498844.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+BRCA1:  78%|███████▊  | 18/23 [02:21<00:42,  8.46s/it][A
+BRCA1:  83%|████████▎ | 19/23 [02:28<00:33,  8.28s/it][A
+BRCA1:  87%|████████▋ | 20/23 [02:36<00:24,  8.19s/it][A
+BRCA1:  91%|█████████▏| 21/23 [02:44<00:16,  8.13s/it][A
+BRCA1:  96%|█████████▌| 22/23 [02:52<00:08,  8.04s/it][A
+BRCA1: 100%|██████████| 23/23 [03:00<00:00,  7.95s/it][ABRCA1: 100%|██████████| 23/23 [03:00<00:00,  7.84s/it]
+Proteins:  14%|█▍        | 1/7 [03:00<18:02, 180.43s/it]  BRCA1      S0     phase=0  dom_k=0  AC/total=0.219
+  BRCA1      SR     phase=0  dom_k=0  AC/total=0.218
+  BRCA1      S1     phase=0  dom_k=0  AC/total=0.226
+  BRCA1      S2     phase=0  dom_k=0  AC/total=0.225
+  BRCA1      S3     phase=0  dom_k=0  AC/total=0.215
+  BRCA1      S4     phase=0  dom_k=0  AC/total=0.231
+  BRCA1      S4R    phase=0  dom_k=0  AC/total=0.236
+  BRCA1      S5     phase=0  dom_k=0  AC/total=0.234
+  BRCA1      S5R    phase=0  dom_k=0  AC/total=0.232
+  BRCA1      S6     phase=0  dom_k=0  AC/total=0.252
+  BRCA1      S6R    phase=0  dom_k=0  AC/total=0.295
+  BRCA1      S7     phase=2  dom_k=2  AC/total=0.544
+  BRCA1      S7R    phase=2  dom_k=3  AC/total=0.523
+  BRCA1      S8     phase=2  dom_k=2  AC/total=0.424
+  BRCA1      S8R    phase=1  dom_k=1  AC/total=0.491
+  BRCA1      S9     phase=0  dom_k=0  AC/total=0.214
+  BRCA1      S9R    phase=0  dom_k=0  AC/total=0.278
+  BRCA1      AFSP   phase=0  dom_k=0  AC/total=0.270
+  BRCA1      AFRP   phase=0  dom_k=0  AC/total=0.298
+  BRCA1      BESP   phase=0  dom_k=0  AC/total=0.244
+  BRCA1      BERP   phase=0  dom_k=0  AC/total=0.228
+  BRCA1      MDSP   phase=0  dom_k=0  AC/total=0.265
+  BRCA1      MDRP   phase=0  dom_k=0  AC/total=0.241
+
+CIRBP:   0%|          | 0/23 [00:00<?, ?it/s][A
+CIRBP:   4%|▍         | 1/23 [00:01<00:35,  1.61s/it][A
+CIRBP:   9%|▊         | 2/23 [00:02<00:30,  1.47s/it][A
+CIRBP:  13%|█▎        | 3/23 [00:04<00:29,  1.46s/it][A
+CIRBP:  17%|█▋        | 4/23 [00:05<00:27,  1.47s/it][A
+CIRBP:  22%|██▏       | 5/23 [00:07<00:26,  1.49s/it][A
+CIRBP:  26%|██▌       | 6/23 [00:08<00:24,  1.47s/it][A
+CIRBP:  30%|███       | 7/23 [00:10<00:23,  1.46s/it][A
+CIRBP:  35%|███▍      | 8/23 [00:11<00:22,  1.47s/it][A
+CIRBP:  39%|███▉      | 9/23 [00:13<00:20,  1.48s/it][A
+CIRBP:  43%|████▎     | 10/23 [00:14<00:19,  1.49s/it][A
+CIRBP:  48%|████▊     | 11/23 [00:16<00:17,  1.47s/it][A
+CIRBP:  52%|█████▏    | 12/23 [00:18<00:19,  1.77s/it][A
+CIRBP:  57%|█████▋    | 13/23 [00:21<00:19,  1.98s/it][A
+CIRBP:  61%|██████    | 14/23 [00:23<00:17,  1.98s/it][A
+CIRBP:  65%|██████▌   | 15/23 [00:25<00:15,  1.96s/it][A
+CIRBP:  70%|██████▉   | 16/23 [00:28<00:16,  2.42s/it][A
+CIRBP:  74%|███████▍  | 17/23 [00:32<00:16,  2.75s/it][A
+CIRBP:  78%|███████▊  | 18/23 [00:34<00:12,  2.54s/it][A
+CIRBP:  83%|████████▎ | 19/23 [00:36<00:09,  2.41s/it][A
+CIRBP:  87%|████████▋ | 20/23 [00:38<00:06,  2.28s/it][A
+CIRBP:  91%|█████████▏| 21/23 [00:40<00:04,  2.21s/it][A
+CIRBP:  96%|█████████▌| 22/23 [00:42<00:02,  2.11s/it][A
+CIRBP: 100%|██████████| 23/23 [00:44<00:00,  2.07s/it][ACIRBP: 100%|██████████| 23/23 [00:44<00:00,  1.92s/it]
+Proteins:  29%|██▊       | 2/7 [03:44<08:21, 100.22s/it]  CIRBP      S0     phase=1  dom_k=1  AC/total=0.903
+  CIRBP      SR     phase=1  dom_k=1  AC/total=0.907
+  CIRBP      S1     phase=1  dom_k=1  AC/total=0.900
+  CIRBP      S2     phase=1  dom_k=1  AC/total=0.566
+  CIRBP      S3     phase=1  dom_k=1  AC/total=0.800
+  CIRBP      S4     phase=1  dom_k=1  AC/total=0.848
+  CIRBP      S4R    phase=2  dom_k=3  AC/total=0.866
+  CIRBP      S5     phase=1  dom_k=1  AC/total=0.850
+  CIRBP      S5R    phase=2  dom_k=4  AC/total=0.902
+  CIRBP      S6     phase=1  dom_k=1  AC/total=0.893
+  CIRBP      S6R    phase=1  dom_k=1  AC/total=0.837
+  CIRBP      S7     phase=1  dom_k=1  AC/total=0.453
+  CIRBP      S7R    phase=1  dom_k=1  AC/total=0.574
+  CIRBP      S8     phase=1  dom_k=1  AC/total=0.672
+  CIRBP      S8R    phase=1  dom_k=1  AC/total=0.763
+  CIRBP      S9     phase=1  dom_k=1  AC/total=0.403
+  CIRBP      S9R    phase=1  dom_k=1  AC/total=0.535
+  CIRBP      AFSP   phase=1  dom_k=1  AC/total=0.859
+  CIRBP      AFRP   phase=1  dom_k=1  AC/total=0.899
+  CIRBP      BESP   phase=1  dom_k=1  AC/total=0.909
+  CIRBP      BERP   phase=1  dom_k=1  AC/total=0.902
+  CIRBP      MDSP   phase=1  dom_k=1  AC/total=0.913
+  CIRBP      MDRP   phase=1  dom_k=1  AC/total=0.862
+
+FUS:   0%|          | 0/23 [00:00<?, ?it/s][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 106740.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:   4%|▍         | 1/23 [00:03<01:20,  3.64s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 109080.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:   9%|▊         | 2/23 [00:07<01:15,  3.59s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 115820.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:  13%|█▎        | 3/23 [00:10<01:12,  3.63s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 115600.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:  17%|█▋        | 4/23 [00:14<01:09,  3.66s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 114770.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:  22%|██▏       | 5/23 [00:18<01:06,  3.72s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 114725.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:  26%|██▌       | 6/23 [00:22<01:03,  3.76s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 117065.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:  30%|███       | 7/23 [00:25<00:59,  3.73s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 114548.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:  35%|███▍      | 8/23 [00:29<00:56,  3.77s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 116888.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:  39%|███▉      | 9/23 [00:33<00:52,  3.72s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 114522.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:  43%|████▎     | 10/23 [00:37<00:48,  3.76s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 116862.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:  48%|████▊     | 11/23 [00:40<00:44,  3.73s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 393020.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:  52%|█████▏    | 12/23 [00:45<00:43,  3.96s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 394640.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:  57%|█████▋    | 13/23 [00:50<00:41,  4.17s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 249520.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:  61%|██████    | 14/23 [00:54<00:37,  4.18s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 251860.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:  65%|██████▌   | 15/23 [00:58<00:33,  4.24s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 679320.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:  70%|██████▉   | 16/23 [01:04<00:32,  4.61s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 706860.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:  74%|███████▍  | 17/23 [01:09<00:29,  4.96s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 250460.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+FUS:  78%|███████▊  | 18/23 [01:14<00:23,  4.72s/it][A
+FUS:  83%|████████▎ | 19/23 [01:18<00:18,  4.55s/it][A
+FUS:  87%|████████▋ | 20/23 [01:22<00:13,  4.49s/it][A
+FUS:  91%|█████████▏| 21/23 [01:26<00:08,  4.36s/it][A
+FUS:  96%|█████████▌| 22/23 [01:30<00:04,  4.28s/it][A
+FUS: 100%|██████████| 23/23 [01:34<00:00,  4.28s/it][AFUS: 100%|██████████| 23/23 [01:34<00:00,  4.13s/it]
+Proteins:  43%|████▎     | 3/7 [05:19<06:31, 97.81s/it]   FUS        S0     phase=0  dom_k=0  AC/total=0.222
+  FUS        SR     phase=0  dom_k=0  AC/total=0.231
+  FUS        S1     phase=0  dom_k=0  AC/total=0.231
+  FUS        S2     phase=0  dom_k=0  AC/total=0.250
+  FUS        S3     phase=0  dom_k=0  AC/total=0.263
+  FUS        S4     phase=0  dom_k=0  AC/total=0.287
+  FUS        S4R    phase=0  dom_k=0  AC/total=0.346
+  FUS        S5     phase=0  dom_k=0  AC/total=0.311
+  FUS        S5R    phase=0  dom_k=0  AC/total=0.301
+  FUS        S6     phase=1  dom_k=1  AC/total=0.414
+  FUS        S6R    phase=0  dom_k=0  AC/total=0.353
+  FUS        S7     phase=0  dom_k=0  AC/total=0.255
+  FUS        S7R    phase=0  dom_k=0  AC/total=0.238
+  FUS        S8     phase=0  dom_k=0  AC/total=0.245
+  FUS        S8R    phase=0  dom_k=0  AC/total=0.234
+  FUS        S9     phase=0  dom_k=0  AC/total=0.247
+  FUS        S9R    phase=0  dom_k=0  AC/total=0.216
+  FUS        AFSP   phase=1  dom_k=1  AC/total=0.534
+  FUS        AFRP   phase=1  dom_k=1  AC/total=0.409
+  FUS        BESP   phase=1  dom_k=1  AC/total=0.473
+  FUS        BERP   phase=0  dom_k=0  AC/total=0.279
+  FUS        MDSP   phase=1  dom_k=1  AC/total=0.402
+  FUS        MDRP   phase=0  dom_k=0  AC/total=0.267
+
+G3BP1:   0%|          | 0/23 [00:00<?, ?it/s][A
+G3BP1:   4%|▍         | 1/23 [00:04<01:30,  4.12s/it][A
+G3BP1:   9%|▊         | 2/23 [00:08<01:28,  4.20s/it][A
+G3BP1:  13%|█▎        | 3/23 [00:12<01:26,  4.33s/it][A
+G3BP1:  17%|█▋        | 4/23 [00:17<01:22,  4.35s/it][A
+G3BP1:  22%|██▏       | 5/23 [00:21<01:18,  4.37s/it][A
+G3BP1:  26%|██▌       | 6/23 [00:26<01:14,  4.39s/it][A
+G3BP1:  30%|███       | 7/23 [00:30<01:10,  4.39s/it][A
+G3BP1:  35%|███▍      | 8/23 [00:34<01:05,  4.39s/it][A
+G3BP1:  39%|███▉      | 9/23 [00:39<01:01,  4.42s/it][A
+G3BP1:  43%|████▎     | 10/23 [00:43<00:57,  4.40s/it][A
+G3BP1:  48%|████▊     | 11/23 [00:48<00:52,  4.38s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 300140.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+G3BP1:  52%|█████▏    | 12/23 [00:52<00:48,  4.40s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 302480.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+G3BP1:  57%|█████▋    | 13/23 [00:57<00:44,  4.46s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 157360.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+G3BP1:  61%|██████    | 14/23 [01:01<00:38,  4.31s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 159700.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+G3BP1:  65%|██████▌   | 15/23 [01:05<00:33,  4.22s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 586440.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+G3BP1:  70%|██████▉   | 16/23 [01:10<00:31,  4.57s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 614700.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+G3BP1:  74%|███████▍  | 17/23 [01:15<00:29,  4.85s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 157580.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+G3BP1:  78%|███████▊  | 18/23 [01:19<00:23,  4.60s/it][A
+G3BP1:  83%|████████▎ | 19/23 [01:23<00:17,  4.40s/it][A
+G3BP1:  87%|████████▋ | 20/23 [01:27<00:12,  4.25s/it][A
+G3BP1:  91%|█████████▏| 21/23 [01:31<00:08,  4.14s/it][A
+G3BP1:  96%|█████████▌| 22/23 [01:35<00:04,  4.12s/it][A
+G3BP1: 100%|██████████| 23/23 [01:39<00:00,  4.09s/it][AG3BP1: 100%|██████████| 23/23 [01:39<00:00,  4.34s/it]
+Proteins:  57%|█████▋    | 4/7 [06:59<04:55, 98.58s/it]  G3BP1      S0     phase=0  dom_k=0  AC/total=0.261
+  G3BP1      SR     phase=0  dom_k=0  AC/total=0.235
+  G3BP1      S1     phase=0  dom_k=0  AC/total=0.247
+  G3BP1      S2     phase=0  dom_k=0  AC/total=0.235
+  G3BP1      S3     phase=0  dom_k=0  AC/total=0.251
+  G3BP1      S4     phase=0  dom_k=0  AC/total=0.286
+  G3BP1      S4R    phase=0  dom_k=0  AC/total=0.308
+  G3BP1      S5     phase=0  dom_k=0  AC/total=0.305
+  G3BP1      S5R    phase=0  dom_k=0  AC/total=0.341
+  G3BP1      S6     phase=0  dom_k=0  AC/total=0.317
+  G3BP1      S6R    phase=0  dom_k=0  AC/total=0.395
+  G3BP1      S7     phase=0  dom_k=0  AC/total=0.210
+  G3BP1      S7R    phase=0  dom_k=0  AC/total=0.246
+  G3BP1      S8     phase=0  dom_k=0  AC/total=0.239
+  G3BP1      S8R    phase=0  dom_k=0  AC/total=0.279
+  G3BP1      S9     phase=0  dom_k=0  AC/total=0.229
+  G3BP1      S9R    phase=0  dom_k=0  AC/total=0.214
+  G3BP1      AFSP   phase=1  dom_k=1  AC/total=0.573
+  G3BP1      AFRP   phase=0  dom_k=0  AC/total=0.394
+  G3BP1      BESP   phase=1  dom_k=1  AC/total=0.549
+  G3BP1      BERP   phase=1  dom_k=1  AC/total=0.405
+  G3BP1      MDSP   phase=1  dom_k=1  AC/total=0.480
+  G3BP1      MDRP   phase=0  dom_k=0  AC/total=0.346
+
+HNRNPA1:   0%|          | 0/23 [00:00<?, ?it/s][A
+HNRNPA1:   4%|▍         | 1/23 [00:03<01:13,  3.33s/it][A
+HNRNPA1:   9%|▊         | 2/23 [00:06<01:13,  3.49s/it][A
+HNRNPA1:  13%|█▎        | 3/23 [00:10<01:07,  3.40s/it][A
+HNRNPA1:  17%|█▋        | 4/23 [00:13<01:05,  3.45s/it][A
+HNRNPA1:  22%|██▏       | 5/23 [00:17<01:01,  3.42s/it][A
+HNRNPA1:  26%|██▌       | 6/23 [00:20<00:57,  3.38s/it][A
+HNRNPA1:  30%|███       | 7/23 [00:23<00:55,  3.44s/it][A
+HNRNPA1:  35%|███▍      | 8/23 [00:27<00:51,  3.42s/it][A
+HNRNPA1:  39%|███▉      | 9/23 [00:30<00:47,  3.41s/it][A
+HNRNPA1:  43%|████▎     | 10/23 [00:34<00:43,  3.38s/it][A
+HNRNPA1:  48%|████▊     | 11/23 [00:37<00:40,  3.37s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 101600.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+HNRNPA1:  52%|█████▏    | 12/23 [00:41<00:38,  3.46s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 103940.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+HNRNPA1:  57%|█████▋    | 13/23 [00:44<00:35,  3.57s/it][A
+HNRNPA1:  61%|██████    | 14/23 [00:48<00:32,  3.66s/it][A
+HNRNPA1:  65%|██████▌   | 15/23 [00:52<00:30,  3.79s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 387900.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+HNRNPA1:  70%|██████▉   | 16/23 [00:57<00:28,  4.09s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 389520.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+HNRNPA1:  74%|███████▍  | 17/23 [01:02<00:25,  4.24s/it][A
+HNRNPA1:  78%|███████▊  | 18/23 [01:06<00:20,  4.14s/it][A
+HNRNPA1:  83%|████████▎ | 19/23 [01:10<00:16,  4.09s/it][A
+HNRNPA1:  87%|████████▋ | 20/23 [01:13<00:12,  4.00s/it][A
+HNRNPA1:  91%|█████████▏| 21/23 [01:17<00:07,  3.99s/it][A
+HNRNPA1:  96%|█████████▌| 22/23 [01:21<00:03,  3.97s/it][A
+HNRNPA1: 100%|██████████| 23/23 [01:25<00:00,  3.98s/it][AHNRNPA1: 100%|██████████| 23/23 [01:25<00:00,  3.73s/it]
+Proteins:  71%|███████▏  | 5/7 [08:25<03:07, 93.98s/it]  HNRNPA1    S0     phase=1  dom_k=1  AC/total=0.851
+  HNRNPA1    SR     phase=2  dom_k=6  AC/total=0.827
+  HNRNPA1    S1     phase=1  dom_k=1  AC/total=0.842
+  HNRNPA1    S2     phase=1  dom_k=1  AC/total=0.794
+  HNRNPA1    S3     phase=1  dom_k=1  AC/total=0.829
+  HNRNPA1    S4     phase=1  dom_k=1  AC/total=0.858
+  HNRNPA1    S4R    phase=1  dom_k=1  AC/total=0.867
+  HNRNPA1    S5     phase=1  dom_k=1  AC/total=0.855
+  HNRNPA1    S5R    phase=1  dom_k=1  AC/total=0.859
+  HNRNPA1    S6     phase=1  dom_k=1  AC/total=0.650
+  HNRNPA1    S6R    phase=1  dom_k=1  AC/total=0.854
+  HNRNPA1    S7     phase=1  dom_k=1  AC/total=0.638
+  HNRNPA1    S7R    phase=1  dom_k=1  AC/total=0.704
+  HNRNPA1    S8     phase=1  dom_k=1  AC/total=0.821
+  HNRNPA1    S8R    phase=2  dom_k=3  AC/total=0.828
+  HNRNPA1    S9     phase=0  dom_k=0  AC/total=0.349
+  HNRNPA1    S9R    phase=1  dom_k=1  AC/total=0.470
+  HNRNPA1    AFSP   phase=1  dom_k=1  AC/total=0.874
+  HNRNPA1    AFRP   phase=1  dom_k=1  AC/total=0.854
+  HNRNPA1    BESP   phase=1  dom_k=1  AC/total=0.861
+  HNRNPA1    BERP   phase=1  dom_k=1  AC/total=0.843
+  HNRNPA1    MDSP   phase=1  dom_k=1  AC/total=0.863
+  HNRNPA1    MDRP   phase=1  dom_k=1  AC/total=0.843
+
+IL2RG:   0%|          | 0/23 [00:00<?, ?it/s][A
+IL2RG:   4%|▍         | 1/23 [00:03<01:14,  3.37s/it][A
+IL2RG:   9%|▊         | 2/23 [00:06<01:11,  3.42s/it][A
+IL2RG:  13%|█▎        | 3/23 [00:10<01:09,  3.46s/it][A
+IL2RG:  17%|█▋        | 4/23 [00:13<01:06,  3.53s/it][A
+IL2RG:  22%|██▏       | 5/23 [00:17<01:04,  3.56s/it][A
+IL2RG:  26%|██▌       | 6/23 [00:21<01:00,  3.59s/it][A
+IL2RG:  30%|███       | 7/23 [00:24<00:57,  3.59s/it][A
+IL2RG:  35%|███▍      | 8/23 [00:28<00:54,  3.60s/it][A
+IL2RG:  39%|███▉      | 9/23 [00:32<00:50,  3.62s/it][A
+IL2RG:  43%|████▎     | 10/23 [00:35<00:46,  3.61s/it][A
+IL2RG:  48%|████▊     | 11/23 [00:39<00:43,  3.65s/it][A
+IL2RG:  52%|█████▏    | 12/23 [00:43<00:42,  3.91s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 100440.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+IL2RG:  57%|█████▋    | 13/23 [00:47<00:39,  3.91s/it][A
+IL2RG:  61%|██████    | 14/23 [00:51<00:34,  3.89s/it][A
+IL2RG:  65%|██████▌   | 15/23 [00:55<00:31,  3.96s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 384380.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+IL2RG:  70%|██████▉   | 16/23 [01:00<00:29,  4.21s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 386720.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+IL2RG:  74%|███████▍  | 17/23 [01:05<00:26,  4.34s/it][A
+IL2RG:  78%|███████▊  | 18/23 [01:09<00:21,  4.29s/it][A
+IL2RG:  83%|████████▎ | 19/23 [01:13<00:17,  4.25s/it][A
+IL2RG:  87%|████████▋ | 20/23 [01:17<00:12,  4.25s/it][A
+IL2RG:  91%|█████████▏| 21/23 [01:21<00:08,  4.14s/it][A
+IL2RG:  96%|█████████▌| 22/23 [01:25<00:04,  4.13s/it][A
+IL2RG: 100%|██████████| 23/23 [01:29<00:00,  4.10s/it][AIL2RG: 100%|██████████| 23/23 [01:29<00:00,  3.90s/it]
+Proteins:  86%|████████▌ | 6/7 [09:54<01:32, 92.56s/it]  IL2RG      S0     phase=0  dom_k=0  AC/total=0.252
+  IL2RG      SR     phase=0  dom_k=0  AC/total=0.216
+  IL2RG      S1     phase=0  dom_k=0  AC/total=0.269
+  IL2RG      S2     phase=0  dom_k=0  AC/total=0.232
+  IL2RG      S3     phase=0  dom_k=0  AC/total=0.254
+  IL2RG      S4     phase=0  dom_k=0  AC/total=0.233
+  IL2RG      S4R    phase=0  dom_k=0  AC/total=0.227
+  IL2RG      S5     phase=0  dom_k=0  AC/total=0.280
+  IL2RG      S5R    phase=0  dom_k=0  AC/total=0.256
+  IL2RG      S6     phase=0  dom_k=0  AC/total=0.246
+  IL2RG      S6R    phase=0  dom_k=0  AC/total=0.225
+  IL2RG      S7     phase=0  dom_k=0  AC/total=0.236
+  IL2RG      S7R    phase=0  dom_k=0  AC/total=0.225
+  IL2RG      S8     phase=0  dom_k=0  AC/total=0.217
+  IL2RG      S8R    phase=0  dom_k=0  AC/total=0.244
+  IL2RG      S9     phase=0  dom_k=0  AC/total=0.220
+  IL2RG      S9R    phase=0  dom_k=0  AC/total=0.228
+  IL2RG      AFSP   phase=1  dom_k=1  AC/total=0.633
+  IL2RG      AFRP   phase=1  dom_k=1  AC/total=0.422
+  IL2RG      BESP   phase=1  dom_k=1  AC/total=0.529
+  IL2RG      BERP   phase=0  dom_k=0  AC/total=0.298
+  IL2RG      MDSP   phase=1  dom_k=1  AC/total=0.408
+  IL2RG      MDRP   phase=0  dom_k=0  AC/total=0.268
+
+TDP43:   0%|          | 0/23 [00:00<?, ?it/s][A
+TDP43:   4%|▍         | 1/23 [00:04<01:28,  4.03s/it][A
+TDP43:   9%|▊         | 2/23 [00:08<01:25,  4.05s/it][A
+TDP43:  13%|█▎        | 3/23 [00:12<01:19,  3.99s/it][A
+TDP43:  17%|█▋        | 4/23 [00:15<01:15,  3.97s/it][A
+TDP43:  22%|██▏       | 5/23 [00:19<01:11,  3.98s/it][A
+TDP43:  26%|██▌       | 6/23 [00:23<01:07,  3.99s/it][A
+TDP43:  30%|███       | 7/23 [00:28<01:04,  4.04s/it][A
+TDP43:  35%|███▍      | 8/23 [00:32<01:00,  4.04s/it][A
+TDP43:  39%|███▉      | 9/23 [00:36<00:57,  4.08s/it][A
+TDP43:  43%|████▎     | 10/23 [00:40<00:51,  4.00s/it][A
+TDP43:  48%|████▊     | 11/23 [00:43<00:47,  3.95s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 196100.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+TDP43:  52%|█████▏    | 12/23 [00:47<00:43,  3.98s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 197720.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+TDP43:  57%|█████▋    | 13/23 [00:52<00:40,  4.01s/it][A
+TDP43:  61%|██████    | 14/23 [00:56<00:36,  4.11s/it][A
+TDP43:  65%|██████▌   | 15/23 [01:00<00:33,  4.19s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 482400.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+TDP43:  70%|██████▉   | 16/23 [01:05<00:31,  4.43s/it][A/home/vdaslab/miniconda/envs/OpenMM/lib/python3.10/site-packages/mdtraj/formats/pdb/pdbstructure.py:204: UserWarning: Need to guess atom number     1 starting from atom 484020.
+  warnings.warn(f'Need to guess atom number {num_str} starting from atom {pdbstructure._next_atom_number}.')
+
+TDP43:  74%|███████▍  | 17/23 [01:10<00:27,  4.64s/it][A
+TDP43:  78%|███████▊  | 18/23 [01:15<00:23,  4.63s/it][A
+TDP43:  83%|████████▎ | 19/23 [01:20<00:18,  4.65s/it][A
+TDP43:  87%|████████▋ | 20/23 [01:24<00:13,  4.67s/it][A
+TDP43:  91%|█████████▏| 21/23 [01:29<00:09,  4.65s/it][A
+TDP43:  96%|█████████▌| 22/23 [01:33<00:04,  4.58s/it][A
+TDP43: 100%|██████████| 23/23 [01:38<00:00,  4.55s/it][ATDP43: 100%|██████████| 23/23 [01:38<00:00,  4.28s/it]
+Proteins: 100%|██████████| 7/7 [11:33<00:00, 94.48s/it]Proteins: 100%|██████████| 7/7 [11:33<00:00, 99.03s/it]
+  TDP43      S0     phase=0  dom_k=0  AC/total=0.242
+  TDP43      SR     phase=0  dom_k=0  AC/total=0.213
+  TDP43      S1     phase=0  dom_k=0  AC/total=0.237
+  TDP43      S2     phase=0  dom_k=0  AC/total=0.235
+  TDP43      S3     phase=0  dom_k=0  AC/total=0.215
+  TDP43      S4     phase=0  dom_k=0  AC/total=0.215
+  TDP43      S4R    phase=0  dom_k=0  AC/total=0.253
+  TDP43      S5     phase=0  dom_k=0  AC/total=0.240
+  TDP43      S5R    phase=0  dom_k=0  AC/total=0.273
+  TDP43      S6     phase=0  dom_k=0  AC/total=0.240
+  TDP43      S6R    phase=0  dom_k=0  AC/total=0.230
+  TDP43      S7     phase=0  dom_k=0  AC/total=0.244
+  TDP43      S7R    phase=0  dom_k=0  AC/total=0.251
+  TDP43      S8     phase=0  dom_k=0  AC/total=0.261
+  TDP43      S8R    phase=0  dom_k=0  AC/total=0.234
+  TDP43      S9     phase=0  dom_k=0  AC/total=0.233
+  TDP43      S9R    phase=0  dom_k=0  AC/total=0.212
+  TDP43      AFSP   phase=1  dom_k=1  AC/total=0.599
+  TDP43      AFRP   phase=0  dom_k=0  AC/total=0.300
+  TDP43      BESP   phase=1  dom_k=1  AC/total=0.545
+  TDP43      BERP   phase=0  dom_k=0  AC/total=0.274
+  TDP43      MDSP   phase=1  dom_k=1  AC/total=0.494
+  TDP43      MDRP   phase=0  dom_k=0  AC/total=0.263
+Saved to condensation_labels.npz
+
+Labels: 65 condensing, 96 non-condensing (0 missing)
+Proteins:   0%|          | 0/7 [00:00<?, ?it/s]
+BRCA1:   0%|          | 0/23 [00:00<?, ?it/s][A
+
+BRCA1      S0    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      S0    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 441505.68it/s]
+
+BRCA1:   4%|▍         | 1/23 [00:05<02:06,  5.73s/it][A
+
+BRCA1      SR    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      SR    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 429450.92it/s]
+
+BRCA1:   9%|▊         | 2/23 [00:11<02:03,  5.86s/it][A
+
+BRCA1      S1    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      S1    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 404920.74it/s]
+
+BRCA1:  13%|█▎        | 3/23 [00:17<01:59,  6.00s/it][A
+
+BRCA1      S2    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      S2    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 430553.02it/s]
+
+BRCA1:  17%|█▋        | 4/23 [00:24<01:56,  6.11s/it][A
+
+BRCA1      S3    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      S3    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 445807.33it/s]
+
+BRCA1:  22%|██▏       | 5/23 [00:30<01:50,  6.16s/it][A
+
+BRCA1      S4    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      S4    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 446202.55it/s]
+
+BRCA1:  26%|██▌       | 6/23 [00:36<01:45,  6.19s/it][A
+
+BRCA1      S4R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      S4R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 443450.64it/s]
+
+BRCA1:  30%|███       | 7/23 [00:42<01:39,  6.20s/it][A
+
+BRCA1      S5    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      S5    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 414935.27it/s]
+
+BRCA1:  35%|███▍      | 8/23 [00:49<01:33,  6.23s/it][A
+
+BRCA1      S5R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      S5R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 425817.66it/s]
+
+BRCA1:  39%|███▉      | 9/23 [00:56<01:31,  6.56s/it][A
+
+BRCA1      S6    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      S6    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 430921.64it/s]
+
+BRCA1:  43%|████▎     | 10/23 [01:02<01:24,  6.47s/it][A
+
+BRCA1      S6R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      S6R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 451810.13it/s]
+
+BRCA1:  48%|████▊     | 11/23 [01:08<01:16,  6.40s/it][A
+
+BRCA1      S7    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      S7    [cond]: 100%|██████████| 120/120 [00:00<00:00, 445412.81it/s]
+
+BRCA1:  52%|█████▏    | 12/23 [01:16<01:14,  6.78s/it][A
+
+BRCA1      S7R   [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      S7R   [cond]: 100%|██████████| 120/120 [00:00<00:00, 453030.14it/s]
+
+BRCA1:  57%|█████▋    | 13/23 [01:23<01:08,  6.84s/it][A
+
+BRCA1      S8    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      S8    [cond]: 100%|██████████| 120/120 [00:00<00:00, 441118.74it/s]
+
+BRCA1:  61%|██████    | 14/23 [01:30<01:01,  6.86s/it][A
+
+BRCA1      S8R   [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      S8R   [cond]: 100%|██████████| 120/120 [00:00<00:00, 433146.71it/s]
+
+BRCA1:  65%|██████▌   | 15/23 [01:37<00:54,  6.79s/it][A
+
+BRCA1      S9    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      S9    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 428719.32it/s]
+
+BRCA1:  70%|██████▉   | 16/23 [01:46<00:52,  7.57s/it][A
+
+BRCA1      S9R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      S9R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 435394.88it/s]
+
+BRCA1:  74%|███████▍  | 17/23 [01:54<00:45,  7.64s/it][A
+
+BRCA1      AFSP  [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      AFSP  [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 423667.07it/s]
+
+BRCA1:  78%|███████▊  | 18/23 [02:01<00:37,  7.52s/it][A
+
+BRCA1      AFRP  [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      AFRP  [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 440346.88it/s]
+
+BRCA1:  83%|████████▎ | 19/23 [02:08<00:29,  7.32s/it][A
+
+BRCA1      BESP  [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      BESP  [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 406556.12it/s]
+
+BRCA1:  87%|████████▋ | 20/23 [02:15<00:21,  7.12s/it][A
+
+BRCA1      BERP  [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      BERP  [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 407873.97it/s]
+
+BRCA1:  91%|█████████▏| 21/23 [02:21<00:13,  6.99s/it][A
+
+BRCA1      MDSP  [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      MDSP  [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 460069.91it/s]
+
+BRCA1:  96%|█████████▌| 22/23 [02:28<00:06,  6.90s/it][A
+
+BRCA1      MDRP  [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ABRCA1      MDRP  [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 440732.47it/s]
+
+BRCA1: 100%|██████████| 23/23 [02:35<00:00,  6.82s/it][ABRCA1: 100%|██████████| 23/23 [02:35<00:00,  6.74s/it]
+Proteins:  14%|█▍        | 1/7 [02:35<15:30, 155.03s/it]
+CIRBP:   0%|          | 0/23 [00:00<?, ?it/s][A
+
+CIRBP      S0    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      S0    [cond]: 100%|██████████| 120/120 [00:00<00:00, 432402.47it/s]
+
+CIRBP:   4%|▍         | 1/23 [00:01<00:36,  1.64s/it][A
+
+CIRBP      SR    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      SR    [cond]: 100%|██████████| 120/120 [00:00<00:00, 464314.10it/s]
+
+CIRBP:   9%|▊         | 2/23 [00:03<00:31,  1.50s/it][A
+
+CIRBP      S1    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      S1    [cond]: 100%|██████████| 120/120 [00:00<00:00, 440346.88it/s]
+
+CIRBP:  13%|█▎        | 3/23 [00:04<00:28,  1.44s/it][A
+
+CIRBP      S2    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      S2    [cond]: 100%|██████████| 120/120 [00:00<00:00, 455902.61it/s]
+
+CIRBP:  17%|█▋        | 4/23 [00:05<00:27,  1.42s/it][A
+
+CIRBP      S3    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      S3    [cond]: 100%|██████████| 120/120 [00:00<00:00, 459649.75it/s]
+
+CIRBP:  22%|██▏       | 5/23 [00:07<00:25,  1.41s/it][A
+
+CIRBP      S4    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      S4    [cond]: 100%|██████████| 120/120 [00:00<00:00, 423667.07it/s]
+
+CIRBP:  26%|██▌       | 6/23 [00:08<00:23,  1.39s/it][A
+
+CIRBP      S4R   [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      S4R   [cond]: 100%|██████████| 120/120 [00:00<00:00, 451404.91it/s]
+
+CIRBP:  30%|███       | 7/23 [00:09<00:22,  1.39s/it][A
+
+CIRBP      S5    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      S5    [cond]: 100%|██████████| 120/120 [00:00<00:00, 424023.99it/s]
+
+CIRBP:  35%|███▍      | 8/23 [00:11<00:20,  1.38s/it][A
+
+CIRBP      S5R   [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      S5R   [cond]: 100%|██████████| 120/120 [00:00<00:00, 430921.64it/s]
+
+CIRBP:  39%|███▉      | 9/23 [00:12<00:19,  1.37s/it][A
+
+CIRBP      S6    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      S6    [cond]: 100%|██████████| 120/120 [00:00<00:00, 375889.83it/s]
+
+CIRBP:  43%|████▎     | 10/23 [00:14<00:17,  1.37s/it][A
+
+CIRBP      S6R   [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      S6R   [cond]: 100%|██████████| 120/120 [00:00<00:00, 437666.50it/s]
+
+CIRBP:  48%|████▊     | 11/23 [00:15<00:16,  1.36s/it][A
+
+CIRBP      S7    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      S7    [cond]: 100%|██████████| 120/120 [00:00<00:00, 429450.92it/s]
+
+CIRBP:  52%|█████▏    | 12/23 [00:17<00:17,  1.57s/it][A
+
+CIRBP      S7R   [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      S7R   [cond]: 100%|██████████| 120/120 [00:00<00:00, 463886.16it/s]
+
+CIRBP:  57%|█████▋    | 13/23 [00:19<00:17,  1.72s/it][A
+
+CIRBP      S8    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      S8    [cond]: 100%|██████████| 120/120 [00:00<00:00, 456315.94it/s]
+
+CIRBP:  61%|██████    | 14/23 [00:21<00:15,  1.75s/it][A
+
+CIRBP      S8R   [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      S8R   [cond]: 100%|██████████| 120/120 [00:00<00:00, 458811.74it/s]
+
+CIRBP:  65%|██████▌   | 15/23 [00:23<00:14,  1.76s/it][A
+
+CIRBP      S9    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      S9    [cond]: 100%|██████████| 120/120 [00:00<00:00, 449791.31it/s]
+
+CIRBP:  70%|██████▉   | 16/23 [00:26<00:15,  2.16s/it][A
+
+CIRBP      S9R   [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      S9R   [cond]: 100%|██████████| 120/120 [00:00<00:00, 429817.66it/s]
+
+CIRBP:  74%|███████▍  | 17/23 [00:29<00:14,  2.50s/it][A
+
+CIRBP      AFSP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      AFSP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 450596.67it/s]
+
+CIRBP:  78%|███████▊  | 18/23 [00:31<00:11,  2.31s/it][A
+
+CIRBP      AFRP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      AFRP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 431290.90it/s]
+
+CIRBP:  83%|████████▎ | 19/23 [00:33<00:08,  2.19s/it][A
+
+CIRBP      BESP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      BESP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 460912.53it/s]
+
+CIRBP:  87%|████████▋ | 20/23 [00:35<00:06,  2.08s/it][A
+
+CIRBP      BERP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      BERP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 460490.83it/s]
+
+CIRBP:  91%|█████████▏| 21/23 [00:36<00:03,  1.99s/it][A
+
+CIRBP      MDSP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      MDSP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 466465.69it/s]
+
+CIRBP:  96%|█████████▌| 22/23 [00:38<00:01,  1.91s/it][A
+
+CIRBP      MDRP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ACIRBP      MDRP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 435771.84it/s]
+
+CIRBP: 100%|██████████| 23/23 [00:40<00:00,  1.86s/it][ACIRBP: 100%|██████████| 23/23 [00:40<00:00,  1.75s/it]
+Proteins:  29%|██▊       | 2/7 [03:15<07:17, 87.54s/it] 
+FUS:   0%|          | 0/23 [00:00<?, ?it/s][A
+
+FUS        S0    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        S0    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 457976.78it/s]
+
+FUS:   4%|▍         | 1/23 [00:03<01:09,  3.14s/it][A
+
+FUS        SR    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        SR    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 426539.39it/s]
+
+FUS:   9%|▊         | 2/23 [00:06<01:07,  3.23s/it][A
+
+FUS        S1    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        S1    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 377581.76it/s]
+
+FUS:  13%|█▎        | 3/23 [00:09<01:06,  3.31s/it][A
+
+FUS        S2    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        S2    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 427990.20it/s]
+
+FUS:  17%|█▋        | 4/23 [00:13<01:03,  3.35s/it][A
+
+FUS        S3    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        S3    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 437286.26it/s]
+
+FUS:  22%|██▏       | 5/23 [00:16<01:00,  3.37s/it][A
+
+FUS        S4    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        S4    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 441118.74it/s]
+
+FUS:  26%|██▌       | 6/23 [00:20<00:57,  3.39s/it][A
+
+FUS        S4R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        S4R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 458393.88it/s]
+
+FUS:  30%|███       | 7/23 [00:23<00:54,  3.39s/it][A
+
+FUS        S5    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        S5    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 430921.64it/s]
+
+FUS:  35%|███▍      | 8/23 [00:26<00:50,  3.39s/it][A
+
+FUS        S5R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        S5R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 457560.44it/s]
+
+FUS:  39%|███▉      | 9/23 [00:30<00:47,  3.39s/it][A
+
+FUS        S6    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        S6    [cond]: 100%|██████████| 120/120 [00:00<00:00, 450193.63it/s]
+
+FUS:  43%|████▎     | 10/23 [00:33<00:44,  3.39s/it][A
+
+FUS        S6R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        S6R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 436527.74it/s]
+
+FUS:  48%|████▊     | 11/23 [00:37<00:40,  3.39s/it][A
+
+FUS        S7    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        S7    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 459649.75it/s]
+
+FUS:  52%|█████▏    | 12/23 [00:40<00:38,  3.53s/it][A
+
+FUS        S7R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        S7R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 444625.87it/s]
+
+FUS:  57%|█████▋    | 13/23 [00:45<00:37,  3.73s/it][A
+
+FUS        S8    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        S8    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 441893.31it/s]
+
+FUS:  61%|██████    | 14/23 [00:48<00:34,  3.79s/it][A
+
+FUS        S8R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        S8R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 423310.75it/s]
+
+FUS:  65%|██████▌   | 15/23 [00:52<00:30,  3.81s/it][A
+
+FUS        S9    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        S9    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 436527.74it/s]
+
+FUS:  70%|██████▉   | 16/23 [00:57<00:29,  4.19s/it][A
+
+FUS        S9R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        S9R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 451810.13it/s]
+
+FUS:  74%|███████▍  | 17/23 [01:02<00:26,  4.44s/it][A
+
+FUS        AFSP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        AFSP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 446995.10it/s]
+
+FUS:  78%|███████▊  | 18/23 [01:06<00:21,  4.22s/it][A
+
+FUS        AFRP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        AFRP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 433146.71it/s]
+
+FUS:  83%|████████▎ | 19/23 [01:10<00:16,  4.14s/it][A
+
+FUS        BESP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        BESP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 457560.44it/s]
+
+FUS:  87%|████████▋ | 20/23 [01:14<00:12,  4.07s/it][A
+
+FUS        BERP  [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        BERP  [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 456730.02it/s]
+
+FUS:  91%|█████████▏| 21/23 [01:18<00:08,  4.03s/it][A
+
+FUS        MDSP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        MDSP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 436149.46it/s]
+
+FUS:  96%|█████████▌| 22/23 [01:22<00:03,  3.96s/it][A
+
+FUS        MDRP  [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AFUS        MDRP  [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 454256.75it/s]
+
+FUS: 100%|██████████| 23/23 [01:26<00:00,  3.93s/it][AFUS: 100%|██████████| 23/23 [01:26<00:00,  3.74s/it]
+Proteins:  43%|████▎     | 3/7 [04:41<05:47, 86.89s/it]
+G3BP1:   0%|          | 0/23 [00:00<?, ?it/s][A
+
+G3BP1      S0    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      S0    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 451810.13it/s]
+
+G3BP1:   4%|▍         | 1/23 [00:03<01:26,  3.91s/it][A
+
+G3BP1      SR    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      SR    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 424023.99it/s]
+
+G3BP1:   9%|▊         | 2/23 [00:08<01:24,  4.04s/it][A
+
+G3BP1      S1    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      S1    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 446202.55it/s]
+
+G3BP1:  13%|█▎        | 3/23 [00:12<01:21,  4.07s/it][A
+
+G3BP1      S2    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      S2    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 434267.89it/s]
+
+G3BP1:  17%|█▋        | 4/23 [00:16<01:17,  4.06s/it][A
+
+G3BP1      S3    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      S3    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 450193.63it/s]
+
+G3BP1:  22%|██▏       | 5/23 [00:20<01:13,  4.06s/it][A
+
+G3BP1      S4    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      S4    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 443450.64it/s]
+
+G3BP1:  26%|██▌       | 6/23 [00:24<01:08,  4.04s/it][A
+
+G3BP1      S4R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      S4R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 425817.66it/s]
+
+G3BP1:  30%|███       | 7/23 [00:28<01:05,  4.06s/it][A
+
+G3BP1      S5    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      S5    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 437286.26it/s]
+
+G3BP1:  35%|███▍      | 8/23 [00:32<01:00,  4.06s/it][A
+
+G3BP1      S5R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      S5R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 448988.83it/s]
+
+G3BP1:  39%|███▉      | 9/23 [00:36<00:56,  4.04s/it][A
+
+G3BP1      S6    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      S6    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 451000.43it/s]
+
+G3BP1:  43%|████▎     | 10/23 [00:40<00:52,  4.05s/it][A
+
+G3BP1      S6R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      S6R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 463886.16it/s]
+
+G3BP1:  48%|████▊     | 11/23 [00:44<00:48,  4.03s/it][A
+
+G3BP1      S7    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      S7    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 427626.58it/s]
+
+G3BP1:  52%|█████▏    | 12/23 [00:48<00:44,  4.05s/it][A
+
+G3BP1      S7R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      S7R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 446598.47it/s]
+
+G3BP1:  57%|█████▋    | 13/23 [00:52<00:40,  4.03s/it][A
+
+G3BP1      S8    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      S8    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 457976.78it/s]
+
+G3BP1:  61%|██████    | 14/23 [00:56<00:35,  3.94s/it][A
+
+G3BP1      S8R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      S8R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 459230.36it/s]
+
+G3BP1:  65%|██████▌   | 15/23 [00:59<00:30,  3.85s/it][A
+
+G3BP1      S9    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      S9    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 462182.26it/s]
+
+G3BP1:  70%|██████▉   | 16/23 [01:04<00:28,  4.14s/it][A
+
+G3BP1      S9R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      S9R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 441893.31it/s]
+
+G3BP1:  74%|███████▍  | 17/23 [01:09<00:26,  4.34s/it][A
+
+G3BP1      AFSP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      AFSP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 455490.03it/s]
+
+G3BP1:  78%|███████▊  | 18/23 [01:13<00:20,  4.12s/it][A
+
+G3BP1      AFRP  [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      AFRP  [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 435394.88it/s]
+
+G3BP1:  83%|████████▎ | 19/23 [01:16<00:16,  4.03s/it][A
+
+G3BP1      BESP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      BESP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 467766.25it/s]
+
+G3BP1:  87%|████████▋ | 20/23 [01:20<00:11,  3.93s/it][A
+
+G3BP1      BERP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      BERP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 452216.06it/s]
+
+G3BP1:  91%|█████████▏| 21/23 [01:24<00:07,  3.85s/it][A
+
+G3BP1      MDSP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      MDSP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 438047.42it/s]
+
+G3BP1:  96%|█████████▌| 22/23 [01:27<00:03,  3.78s/it][A
+
+G3BP1      MDRP  [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AG3BP1      MDRP  [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 435771.84it/s]
+
+G3BP1: 100%|██████████| 23/23 [01:31<00:00,  3.73s/it][AG3BP1: 100%|██████████| 23/23 [01:31<00:00,  3.98s/it]
+Proteins:  57%|█████▋    | 4/7 [06:13<04:26, 88.73s/it]
+HNRNPA1:   0%|          | 0/23 [00:00<?, ?it/s][A
+
+HNRNPA1    S0    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    S0    [cond]: 100%|██████████| 120/120 [00:00<00:00, 438811.23it/s]
+
+HNRNPA1:   4%|▍         | 1/23 [00:03<01:12,  3.32s/it][A
+
+HNRNPA1    SR    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    SR    [cond]: 100%|██████████| 120/120 [00:00<00:00, 415964.03it/s]
+
+HNRNPA1:   9%|▊         | 2/23 [00:06<01:09,  3.33s/it][A
+
+HNRNPA1    S1    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    S1    [cond]: 100%|██████████| 120/120 [00:00<00:00, 461335.00it/s]
+
+HNRNPA1:  13%|█▎        | 3/23 [00:09<01:05,  3.29s/it][A
+
+HNRNPA1    S2    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    S2    [cond]: 100%|██████████| 120/120 [00:00<00:00, 432402.47it/s]
+
+HNRNPA1:  17%|█▋        | 4/23 [00:13<01:02,  3.27s/it][A
+
+HNRNPA1    S3    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    S3    [cond]: 100%|██████████| 120/120 [00:00<00:00, 455490.03it/s]
+
+HNRNPA1:  22%|██▏       | 5/23 [00:16<00:58,  3.26s/it][A
+
+HNRNPA1    S4    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    S4    [cond]: 100%|██████████| 120/120 [00:00<00:00, 441118.74it/s]
+
+HNRNPA1:  26%|██▌       | 6/23 [00:19<00:55,  3.26s/it][A
+
+HNRNPA1    S4R   [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    S4R   [cond]: 100%|██████████| 120/120 [00:00<00:00, 433519.79it/s]
+
+HNRNPA1:  30%|███       | 7/23 [00:22<00:51,  3.25s/it][A
+
+HNRNPA1    S5    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    S5    [cond]: 100%|██████████| 120/120 [00:00<00:00, 458393.88it/s]
+
+HNRNPA1:  35%|███▍      | 8/23 [00:26<00:48,  3.23s/it][A
+
+HNRNPA1    S5R   [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    S5R   [cond]: 100%|██████████| 120/120 [00:00<00:00, 428354.45it/s]
+
+HNRNPA1:  39%|███▉      | 9/23 [00:29<00:45,  3.22s/it][A
+
+HNRNPA1    S6    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    S6    [cond]: 100%|██████████| 120/120 [00:00<00:00, 454667.10it/s]
+
+HNRNPA1:  43%|████▎     | 10/23 [00:32<00:41,  3.21s/it][A
+
+HNRNPA1    S6R   [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    S6R   [cond]: 100%|██████████| 120/120 [00:00<00:00, 417690.02it/s]
+
+HNRNPA1:  48%|████▊     | 11/23 [00:35<00:38,  3.21s/it][A
+
+HNRNPA1    S7    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    S7    [cond]: 100%|██████████| 120/120 [00:00<00:00, 457976.78it/s]
+
+HNRNPA1:  52%|█████▏    | 12/23 [00:38<00:34,  3.12s/it][A
+
+HNRNPA1    S7R   [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    S7R   [cond]: 100%|██████████| 120/120 [00:00<00:00, 455490.03it/s]
+
+HNRNPA1:  57%|█████▋    | 13/23 [00:41<00:31,  3.17s/it][A
+
+HNRNPA1    S8    [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    S8    [cond]: 100%|██████████| 120/120 [00:00<00:00, 444233.43it/s]
+
+HNRNPA1:  61%|██████    | 14/23 [00:45<00:29,  3.25s/it][A
+
+HNRNPA1    S8R   [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    S8R   [cond]: 100%|██████████| 120/120 [00:00<00:00, 458811.74it/s]
+
+HNRNPA1:  65%|██████▌   | 15/23 [00:48<00:27,  3.38s/it][A
+
+HNRNPA1    S9    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    S9    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 447790.46it/s]
+
+HNRNPA1:  70%|██████▉   | 16/23 [00:52<00:24,  3.55s/it][A
+
+HNRNPA1    S9R   [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    S9R   [cond]: 100%|██████████| 120/120 [00:00<00:00, 460912.53it/s]
+
+HNRNPA1:  74%|███████▍  | 17/23 [00:57<00:22,  3.71s/it][A
+
+HNRNPA1    AFSP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    AFSP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 459230.36it/s]
+
+HNRNPA1:  78%|███████▊  | 18/23 [01:00<00:18,  3.77s/it][A
+
+HNRNPA1    AFRP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    AFRP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 449389.71it/s]
+
+HNRNPA1:  83%|████████▎ | 19/23 [01:04<00:15,  3.82s/it][A
+
+HNRNPA1    BESP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    BESP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 420833.18it/s]
+
+HNRNPA1:  87%|████████▋ | 20/23 [01:08<00:11,  3.83s/it][A
+
+HNRNPA1    BERP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    BERP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 451810.13it/s]
+
+HNRNPA1:  91%|█████████▏| 21/23 [01:12<00:07,  3.82s/it][A
+
+HNRNPA1    MDSP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    MDSP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 427263.57it/s]
+
+HNRNPA1:  96%|█████████▌| 22/23 [01:16<00:03,  3.77s/it][A
+
+HNRNPA1    MDRP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AHNRNPA1    MDRP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 429084.81it/s]
+
+HNRNPA1: 100%|██████████| 23/23 [01:19<00:00,  3.76s/it][AHNRNPA1: 100%|██████████| 23/23 [01:19<00:00,  3.47s/it]
+Proteins:  71%|███████▏  | 5/7 [07:32<02:51, 85.55s/it]
+IL2RG:   0%|          | 0/23 [00:00<?, ?it/s][A
+
+IL2RG      S0    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      S0    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 426539.39it/s]
+
+IL2RG:   4%|▍         | 1/23 [00:02<01:04,  2.94s/it][A
+
+IL2RG      SR    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      SR    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 450596.67it/s]
+
+IL2RG:   9%|▊         | 2/23 [00:06<01:05,  3.11s/it][A
+
+IL2RG      S1    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      S1    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 470829.26it/s]
+
+IL2RG:  13%|█▎        | 3/23 [00:09<01:03,  3.16s/it][A
+
+IL2RG      S2    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      S2    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 445807.33it/s]
+
+IL2RG:  17%|█▋        | 4/23 [00:12<01:00,  3.19s/it][A
+
+IL2RG      S3    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      S3    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 439961.96it/s]
+
+IL2RG:  22%|██▏       | 5/23 [00:15<00:57,  3.21s/it][A
+
+IL2RG      S4    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      S4    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 431290.90it/s]
+
+IL2RG:  26%|██▌       | 6/23 [00:19<00:54,  3.21s/it][A
+
+IL2RG      S4R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      S4R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 436149.46it/s]
+
+IL2RG:  30%|███       | 7/23 [00:22<00:51,  3.22s/it][A
+
+IL2RG      S5    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      S5    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 448588.66it/s]
+
+IL2RG:  35%|███▍      | 8/23 [00:25<00:48,  3.22s/it][A
+
+IL2RG      S5R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      S5R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 457144.85it/s]
+
+IL2RG:  39%|███▉      | 9/23 [00:28<00:45,  3.22s/it][A
+
+IL2RG      S6    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      S6    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 430553.02it/s]
+
+IL2RG:  43%|████▎     | 10/23 [00:31<00:41,  3.22s/it][A
+
+IL2RG      S6R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      S6R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 432402.47it/s]
+
+IL2RG:  48%|████▊     | 11/23 [00:35<00:38,  3.22s/it][A
+
+IL2RG      S7    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      S7    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 430185.03it/s]
+
+IL2RG:  52%|█████▏    | 12/23 [00:38<00:37,  3.37s/it][A
+
+IL2RG      S7R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      S7R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 452622.73it/s]
+
+IL2RG:  57%|█████▋    | 13/23 [00:42<00:33,  3.31s/it][A
+
+IL2RG      S8    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      S8    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 441505.68it/s]
+
+IL2RG:  61%|██████    | 14/23 [00:45<00:30,  3.35s/it][A
+
+IL2RG      S8R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      S8R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 455490.03it/s]
+
+IL2RG:  65%|██████▌   | 15/23 [00:49<00:27,  3.45s/it][A
+
+IL2RG      S9    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      S9    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 455902.61it/s]
+
+IL2RG:  70%|██████▉   | 16/23 [00:53<00:25,  3.61s/it][A
+
+IL2RG      S9R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      S9R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 432774.27it/s]
+
+IL2RG:  74%|███████▍  | 17/23 [00:57<00:22,  3.76s/it][A
+
+IL2RG      AFSP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      AFSP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 453438.27it/s]
+
+IL2RG:  78%|███████▊  | 18/23 [01:01<00:19,  3.82s/it][A
+
+IL2RG      AFRP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      AFRP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 433519.79it/s]
+
+IL2RG:  83%|████████▎ | 19/23 [01:05<00:15,  3.87s/it][A
+
+IL2RG      BESP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      BESP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 466033.78it/s]
+
+IL2RG:  87%|████████▋ | 20/23 [01:09<00:11,  3.85s/it][A
+
+IL2RG      BERP  [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      BERP  [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 462607.06it/s]
+
+IL2RG:  91%|█████████▏| 21/23 [01:12<00:07,  3.82s/it][A
+
+IL2RG      MDSP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      MDSP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 444233.43it/s]
+
+IL2RG:  96%|█████████▌| 22/23 [01:16<00:03,  3.80s/it][A
+
+IL2RG      MDRP  [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[AIL2RG      MDRP  [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 379861.49it/s]
+
+IL2RG: 100%|██████████| 23/23 [01:20<00:00,  3.76s/it][AIL2RG: 100%|██████████| 23/23 [01:20<00:00,  3.49s/it]
+Proteins:  86%|████████▌ | 6/7 [08:53<01:23, 83.73s/it]
+TDP43:   0%|          | 0/23 [00:00<?, ?it/s][A
+
+TDP43      S0    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      S0    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 426901.17it/s]
+
+TDP43:   4%|▍         | 1/23 [00:03<01:19,  3.61s/it][A
+
+TDP43      SR    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      SR    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 416308.09it/s]
+
+TDP43:   9%|▊         | 2/23 [00:07<01:15,  3.61s/it][A
+
+TDP43      S1    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      S1    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 442281.62it/s]
+
+TDP43:  13%|█▎        | 3/23 [00:10<01:12,  3.64s/it][A
+
+TDP43      S2    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      S2    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 439194.14it/s]
+
+TDP43:  17%|█▋        | 4/23 [00:14<01:09,  3.64s/it][A
+
+TDP43      S3    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      S3    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 451810.13it/s]
+
+TDP43:  22%|██▏       | 5/23 [00:18<01:05,  3.63s/it][A
+
+TDP43      S4    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      S4    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 432774.27it/s]
+
+TDP43:  26%|██▌       | 6/23 [00:21<01:01,  3.63s/it][A
+
+TDP43      S4R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      S4R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 452216.06it/s]
+
+TDP43:  30%|███       | 7/23 [00:25<00:58,  3.63s/it][A
+
+TDP43      S5    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      S5    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 426539.39it/s]
+
+TDP43:  35%|███▍      | 8/23 [00:29<00:54,  3.63s/it][A
+
+TDP43      S5R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      S5R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 435394.88it/s]
+
+TDP43:  39%|███▉      | 9/23 [00:32<00:50,  3.64s/it][A
+
+TDP43      S6    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      S6    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 422955.03it/s]
+
+TDP43:  43%|████▎     | 10/23 [00:36<00:47,  3.64s/it][A
+
+TDP43      S6R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      S6R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 434642.90it/s]
+
+TDP43:  48%|████▊     | 11/23 [00:40<00:43,  3.66s/it][A
+
+TDP43      S7    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      S7    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 442670.61it/s]
+
+TDP43:  52%|█████▏    | 12/23 [00:43<00:39,  3.57s/it][A
+
+TDP43      S7R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      S7R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 155248.76it/s]
+
+TDP43:  57%|█████▋    | 13/23 [00:47<00:36,  3.60s/it][A
+
+TDP43      S8    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      S8    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 448588.66it/s]
+
+TDP43:  61%|██████    | 14/23 [00:51<00:34,  3.83s/it][A
+
+TDP43      S8R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      S8R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 443060.28it/s]
+
+TDP43:  65%|██████▌   | 15/23 [00:55<00:31,  3.90s/it][A
+
+TDP43      S9    [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      S9    [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 459230.36it/s]
+
+TDP43:  70%|██████▉   | 16/23 [00:59<00:28,  4.05s/it][A
+
+TDP43      S9R   [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      S9R   [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 454667.10it/s]
+
+TDP43:  74%|███████▍  | 17/23 [01:04<00:25,  4.18s/it][A
+
+TDP43      AFSP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      AFSP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 430921.64it/s]
+
+TDP43:  78%|███████▊  | 18/23 [01:08<00:21,  4.23s/it][A
+
+TDP43      AFRP  [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      AFRP  [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 461335.00it/s]
+
+TDP43:  83%|████████▎ | 19/23 [01:13<00:17,  4.27s/it][A
+
+TDP43      BESP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      BESP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 439961.96it/s]
+
+TDP43:  87%|████████▋ | 20/23 [01:17<00:12,  4.26s/it][A
+
+TDP43      BERP  [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      BERP  [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 434267.89it/s]
+
+TDP43:  91%|█████████▏| 21/23 [01:21<00:08,  4.23s/it][A
+
+TDP43      MDSP  [cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      MDSP  [cond]: 100%|██████████| 120/120 [00:00<00:00, 446202.55it/s]
+
+TDP43:  96%|█████████▌| 22/23 [01:25<00:04,  4.20s/it][A
+
+TDP43      MDRP  [non-cond]:   0%|          | 0/120 [00:00<?, ?it/s][A[ATDP43      MDRP  [non-cond]: 100%|██████████| 120/120 [00:00<00:00, 451000.43it/s]
+
+TDP43: 100%|██████████| 23/23 [01:29<00:00,  4.14s/it][ATDP43: 100%|██████████| 23/23 [01:29<00:00,  3.90s/it]
+Proteins: 100%|██████████| 7/7 [10:22<00:00, 85.66s/it]Proteins: 100%|██████████| 7/7 [10:22<00:00, 88.96s/it]
+Scanning:   0%|          | 0/19320 [00:00<?, ?it/s]Scanning:   2%|▏         | 400/19320 [00:00<00:04, 3994.30it/s]Scanning:   4%|▍         | 822/19320 [00:00<00:04, 4126.84it/s]Scanning:   6%|▋         | 1247/19320 [00:00<00:04, 4179.83it/s]Scanning:   9%|▊         | 1679/19320 [00:00<00:04, 4232.48it/s]Scanning:  11%|█         | 2108/19320 [00:00<00:04, 4250.26it/s]Scanning:  13%|█▎        | 2537/19320 [00:00<00:03, 4260.65it/s]Scanning:  15%|█▌        | 2964/19320 [00:00<00:03, 4253.53it/s]Scanning:  18%|█▊        | 3393/19320 [00:00<00:03, 4262.32it/s]Scanning:  20%|█▉        | 3822/19320 [00:00<00:03, 4268.88it/s]Scanning:  22%|██▏       | 4250/19320 [00:01<00:03, 4271.17it/s]Scanning:  24%|██▍       | 4682/19320 [00:01<00:03, 4282.90it/s]Scanning:  26%|██▋       | 5113/19320 [00:01<00:03, 4288.60it/s]Scanning:  29%|██▊       | 5542/19320 [00:01<00:03, 4276.80it/s]Scanning:  31%|███       | 5973/19320 [00:01<00:03, 4283.72it/s]Scanning:  33%|███▎      | 6402/19320 [00:01<00:03, 4278.79it/s]Scanning:  35%|███▌      | 6832/19320 [00:01<00:02, 4284.17it/s]Scanning:  38%|███▊      | 7261/19320 [00:01<00:02, 4272.96it/s]Scanning:  40%|███▉      | 7689/19320 [00:01<00:02, 4274.39it/s]Scanning:  42%|████▏     | 8117/19320 [00:01<00:02, 4270.07it/s]Scanning:  44%|████▍     | 8545/19320 [00:02<00:02, 4272.37it/s]Scanning:  46%|████▋     | 8973/19320 [00:02<00:02, 4262.81it/s]Scanning:  49%|████▊     | 9400/19320 [00:02<00:02, 4237.68it/s]Scanning:  51%|█████     | 9828/19320 [00:02<00:02, 4248.42it/s]Scanning:  53%|█████▎    | 10259/19320 [00:02<00:02, 4264.59it/s]Scanning:  55%|█████▌    | 10689/19320 [00:02<00:02, 4272.66it/s]Scanning:  58%|█████▊    | 11118/19320 [00:02<00:01, 4277.12it/s]Scanning:  60%|█████▉    | 11546/19320 [00:02<00:01, 4275.70it/s]Scanning:  62%|██████▏   | 11974/19320 [00:02<00:01, 4272.62it/s]Scanning:  64%|██████▍   | 12402/19320 [00:02<00:01, 4263.84it/s]Scanning:  66%|██████▋   | 12831/19320 [00:03<00:01, 4269.68it/s]Scanning:  69%|██████▊   | 13258/19320 [00:03<00:01, 4269.13it/s]Scanning:  71%|███████   | 13687/19320 [00:03<00:01, 4272.74it/s]Scanning:  73%|███████▎  | 14115/19320 [00:03<00:01, 4274.86it/s]Scanning:  75%|███████▌  | 14543/19320 [00:03<00:01, 4273.69it/s]Scanning:  77%|███████▋  | 14971/19320 [00:03<00:01, 4269.84it/s]Scanning:  80%|███████▉  | 15398/19320 [00:03<00:00, 4269.68it/s]Scanning:  82%|████████▏ | 15825/19320 [00:03<00:00, 4266.39it/s]Scanning:  84%|████████▍ | 16252/19320 [00:03<00:00, 4260.90it/s]Scanning:  86%|████████▋ | 16679/19320 [00:03<00:00, 4262.16it/s]Scanning:  89%|████████▊ | 17107/19320 [00:04<00:00, 4265.65it/s]Scanning:  91%|█████████ | 17537/19320 [00:04<00:00, 4273.25it/s]Scanning:  93%|█████████▎| 17965/19320 [00:04<00:00, 4270.09it/s]Scanning:  95%|█████████▌| 18393/19320 [00:04<00:00, 4270.16it/s]Scanning:  97%|█████████▋| 18821/19320 [00:04<00:00, 4271.64it/s]Scanning: 100%|█████████▉| 19249/19320 [00:04<00:00, 4267.57it/s]Scanning: 100%|██████████| 19320/19320 [00:04<00:00, 4263.67it/s]
+
+0 corrupt file(s) found
+Gap tensor shape: (64, 32, 32)
+Extracting features:   0%|          | 0/19320 [00:00<?, ?it/s]Extracting features:   1%|          | 148/19320 [00:00<00:13, 1472.60it/s]Extracting features:   2%|▏         | 303/19320 [00:00<00:12, 1517.57it/s]Extracting features:   2%|▏         | 459/19320 [00:00<00:12, 1533.90it/s]Extracting features:   3%|▎         | 615/19320 [00:00<00:12, 1542.75it/s]Extracting features:   4%|▍         | 770/19320 [00:00<00:12, 1543.49it/s]Extracting features:   5%|▍         | 926/19320 [00:00<00:11, 1547.90it/s]Extracting features:   6%|▌         | 1082/19320 [00:00<00:11, 1550.71it/s]Extracting features:   6%|▋         | 1238/19320 [00:00<00:11, 1552.29it/s]Extracting features:   7%|▋         | 1394/19320 [00:00<00:11, 1553.88it/s]Extracting features:   8%|▊         | 1550/19320 [00:01<00:11, 1553.60it/s]Extracting features:   9%|▉         | 1706/19320 [00:01<00:11, 1553.91it/s]Extracting features:  10%|▉         | 1862/19320 [00:01<00:11, 1554.51it/s]Extracting features:  10%|█         | 2018/19320 [00:01<00:11, 1554.46it/s]Extracting features:  11%|█▏        | 2174/19320 [00:01<00:11, 1554.87it/s]Extracting features:  12%|█▏        | 2330/19320 [00:01<00:10, 1554.25it/s]Extracting features:  13%|█▎        | 2487/19320 [00:01<00:10, 1558.62it/s]Extracting features:  14%|█▎        | 2645/19320 [00:01<00:10, 1564.17it/s]Extracting features:  15%|█▍        | 2803/19320 [00:01<00:10, 1568.19it/s]Extracting features:  15%|█▌        | 2960/19320 [00:01<00:10, 1567.19it/s]Extracting features:  16%|█▌        | 3118/19320 [00:02<00:10, 1568.99it/s]Extracting features:  17%|█▋        | 3276/19320 [00:02<00:10, 1571.41it/s]Extracting features:  18%|█▊        | 3434/19320 [00:02<00:10, 1572.28it/s]Extracting features:  19%|█▊        | 3592/19320 [00:02<00:09, 1573.68it/s]Extracting features:  19%|█▉        | 3750/19320 [00:02<00:09, 1573.48it/s]Extracting features:  20%|██        | 3908/19320 [00:02<00:09, 1573.02it/s]Extracting features:  21%|██        | 4066/19320 [00:02<00:09, 1573.20it/s]Extracting features:  22%|██▏       | 4224/19320 [00:02<00:09, 1573.33it/s]Extracting features:  23%|██▎       | 4382/19320 [00:02<00:09, 1574.33it/s]Extracting features:  23%|██▎       | 4540/19320 [00:02<00:09, 1575.00it/s]Extracting features:  24%|██▍       | 4698/19320 [00:03<00:09, 1575.51it/s]Extracting features:  25%|██▌       | 4856/19320 [00:03<00:09, 1575.34it/s]Extracting features:  26%|██▌       | 5015/19320 [00:03<00:09, 1577.30it/s]Extracting features:  27%|██▋       | 5173/19320 [00:03<00:08, 1576.83it/s]Extracting features:  28%|██▊       | 5331/19320 [00:03<00:08, 1575.91it/s]Extracting features:  28%|██▊       | 5489/19320 [00:03<00:08, 1570.94it/s]Extracting features:  29%|██▉       | 5647/19320 [00:03<00:08, 1571.78it/s]Extracting features:  30%|███       | 5805/19320 [00:03<00:08, 1573.19it/s]Extracting features:  31%|███       | 5963/19320 [00:03<00:08, 1573.38it/s]Extracting features:  32%|███▏      | 6121/19320 [00:03<00:08, 1572.95it/s]Extracting features:  32%|███▎      | 6279/19320 [00:04<00:08, 1573.53it/s]Extracting features:  33%|███▎      | 6437/19320 [00:04<00:08, 1574.59it/s]Extracting features:  34%|███▍      | 6595/19320 [00:04<00:08, 1575.83it/s]Extracting features:  35%|███▍      | 6753/19320 [00:04<00:07, 1575.49it/s]Extracting features:  36%|███▌      | 6911/19320 [00:04<00:07, 1576.47it/s]Extracting features:  37%|███▋      | 7069/19320 [00:04<00:07, 1577.33it/s]Extracting features:  37%|███▋      | 7227/19320 [00:04<00:07, 1577.86it/s]Extracting features:  38%|███▊      | 7385/19320 [00:04<00:07, 1577.62it/s]Extracting features:  39%|███▉      | 7544/19320 [00:04<00:07, 1578.42it/s]Extracting features:  40%|███▉      | 7702/19320 [00:04<00:07, 1578.87it/s]Extracting features:  41%|████      | 7860/19320 [00:05<00:07, 1578.65it/s]Extracting features:  42%|████▏     | 8018/19320 [00:05<00:07, 1577.90it/s]Extracting features:  42%|████▏     | 8176/19320 [00:05<00:07, 1578.06it/s]Extracting features:  43%|████▎     | 8335/19320 [00:05<00:06, 1578.88it/s]Extracting features:  44%|████▍     | 8493/19320 [00:05<00:06, 1577.99it/s]Extracting features:  45%|████▍     | 8651/19320 [00:05<00:06, 1576.35it/s]Extracting features:  46%|████▌     | 8809/19320 [00:05<00:06, 1576.59it/s]Extracting features:  46%|████▋     | 8967/19320 [00:05<00:06, 1577.46it/s]Extracting features:  47%|████▋     | 9125/19320 [00:05<00:06, 1577.28it/s]Extracting features:  48%|████▊     | 9283/19320 [00:05<00:06, 1576.82it/s]Extracting features:  49%|████▉     | 9442/19320 [00:06<00:06, 1577.80it/s]Extracting features:  50%|████▉     | 9600/19320 [00:06<00:06, 1577.50it/s]Extracting features:  51%|█████     | 9758/19320 [00:06<00:06, 1577.38it/s]Extracting features:  51%|█████▏    | 9917/19320 [00:06<00:05, 1578.20it/s]Extracting features:  52%|█████▏    | 10076/19320 [00:06<00:05, 1579.00it/s]Extracting features:  53%|█████▎    | 10234/19320 [00:06<00:05, 1578.96it/s]Extracting features:  54%|█████▍    | 10393/19320 [00:06<00:05, 1580.61it/s]Extracting features:  55%|█████▍    | 10552/19320 [00:06<00:05, 1581.82it/s]Extracting features:  55%|█████▌    | 10711/19320 [00:06<00:05, 1582.69it/s]Extracting features:  56%|█████▋    | 10871/19320 [00:06<00:05, 1584.89it/s]Extracting features:  57%|█████▋    | 11030/19320 [00:07<00:05, 1585.66it/s]Extracting features:  58%|█████▊    | 11189/19320 [00:07<00:05, 1584.87it/s]Extracting features:  59%|█████▊    | 11348/19320 [00:07<00:05, 1585.07it/s]Extracting features:  60%|█████▉    | 11507/19320 [00:07<00:04, 1584.48it/s]Extracting features:  60%|██████    | 11666/19320 [00:07<00:04, 1584.84it/s]Extracting features:  61%|██████    | 11826/19320 [00:07<00:04, 1586.01it/s]Extracting features:  62%|██████▏   | 11986/19320 [00:07<00:04, 1587.89it/s]Extracting features:  63%|██████▎   | 12145/19320 [00:07<00:04, 1587.36it/s]Extracting features:  64%|██████▎   | 12305/19320 [00:07<00:04, 1588.16it/s]Extracting features:  65%|██████▍   | 12464/19320 [00:07<00:04, 1587.86it/s]Extracting features:  65%|██████▌   | 12623/19320 [00:08<00:04, 1588.49it/s]Extracting features:  66%|██████▌   | 12782/19320 [00:08<00:04, 1587.95it/s]Extracting features:  67%|██████▋   | 12942/19320 [00:08<00:04, 1589.37it/s]Extracting features:  68%|██████▊   | 13101/19320 [00:08<00:03, 1587.35it/s]Extracting features:  69%|██████▊   | 13260/19320 [00:08<00:03, 1587.11it/s]Extracting features:  69%|██████▉   | 13420/19320 [00:08<00:03, 1588.31it/s]Extracting features:  70%|███████   | 13579/19320 [00:08<00:03, 1587.42it/s]Extracting features:  71%|███████   | 13738/19320 [00:08<00:03, 1588.08it/s]Extracting features:  72%|███████▏  | 13898/19320 [00:08<00:03, 1588.95it/s]Extracting features:  73%|███████▎  | 14057/19320 [00:08<00:03, 1587.69it/s]Extracting features:  74%|███████▎  | 14216/19320 [00:09<00:03, 1587.03it/s]Extracting features:  74%|███████▍  | 14375/19320 [00:09<00:03, 1586.45it/s]Extracting features:  75%|███████▌  | 14534/19320 [00:09<00:03, 1587.26it/s]Extracting features:  76%|███████▌  | 14693/19320 [00:09<00:02, 1587.63it/s]Extracting features:  77%|███████▋  | 14852/19320 [00:09<00:02, 1587.37it/s]Extracting features:  78%|███████▊  | 15011/19320 [00:09<00:02, 1586.55it/s]Extracting features:  79%|███████▊  | 15170/19320 [00:09<00:02, 1587.34it/s]Extracting features:  79%|███████▉  | 15330/19320 [00:09<00:02, 1588.50it/s]Extracting features:  80%|████████  | 15489/19320 [00:09<00:02, 1588.67it/s]Extracting features:  81%|████████  | 15648/19320 [00:09<00:02, 1588.86it/s]Extracting features:  82%|████████▏ | 15808/19320 [00:10<00:02, 1590.94it/s]Extracting features:  83%|████████▎ | 15968/19320 [00:10<00:02, 1591.35it/s]Extracting features:  83%|████████▎ | 16128/19320 [00:10<00:02, 1590.48it/s]Extracting features:  84%|████████▍ | 16288/19320 [00:10<00:01, 1590.44it/s]Extracting features:  85%|████████▌ | 16448/19320 [00:10<00:01, 1589.62it/s]Extracting features:  86%|████████▌ | 16607/19320 [00:10<00:01, 1589.46it/s]Extracting features:  87%|████████▋ | 16766/19320 [00:10<00:01, 1589.21it/s]Extracting features:  88%|████████▊ | 16925/19320 [00:10<00:01, 1588.94it/s]Extracting features:  88%|████████▊ | 17085/19320 [00:10<00:01, 1589.59it/s]Extracting features:  89%|████████▉ | 17245/19320 [00:10<00:01, 1590.55it/s]Extracting features:  90%|█████████ | 17405/19320 [00:11<00:01, 1590.43it/s]Extracting features:  91%|█████████ | 17565/19320 [00:11<00:01, 1590.32it/s]Extracting features:  92%|█████████▏| 17725/19320 [00:11<00:01, 1592.12it/s]Extracting features:  93%|█████████▎| 17885/19320 [00:11<00:00, 1591.33it/s]Extracting features:  93%|█████████▎| 18045/19320 [00:11<00:00, 1592.36it/s]Extracting features:  94%|█████████▍| 18205/19320 [00:11<00:00, 1593.89it/s]Extracting features:  95%|█████████▌| 18365/19320 [00:11<00:00, 1594.11it/s]Extracting features:  96%|█████████▌| 18525/19320 [00:11<00:00, 1593.62it/s]Extracting features:  97%|█████████▋| 18685/19320 [00:11<00:00, 1594.07it/s]Extracting features:  98%|█████████▊| 18845/19320 [00:11<00:00, 1594.04it/s]Extracting features:  98%|█████████▊| 19005/19320 [00:12<00:00, 1593.68it/s]Extracting features:  99%|█████████▉| 19165/19320 [00:12<00:00, 1593.85it/s]Extracting features: 100%|██████████| 19320/19320 [00:12<00:00, 1578.83it/s]
+Feature matrix: (19320, 66)
+Labels: (19320,)
+dtype: float64
+
+Original features : 66
+Expanded features : 2211
+dtype             : float64
+C-contiguous      : True
+
+ ────────────────────────────────────────────────────────────
+HistGradient Boosting
+────────────────────────────────────────────────────────────
+accuracy    : 0.7890 ± 0.0055
+roc_auc     : 0.8244 ± 0.0075
+f1          : 0.6826 ± 0.0110
+precision   : 0.8689 ± 0.0064
+recall      : 0.5622 ± 0.0143
+
+ ────────────────────────────────────────────────────────────
+Logistic Regression
+────────────────────────────────────────────────────────────
+accuracy    : 0.6884 ± 0.0066
+roc_auc     : 0.7189 ± 0.0079
+f1          : 0.6039 ± 0.0115
+precision   : 0.6202 ± 0.0069
+recall      : 0.5885 ± 0.0162
+Computing permutation importance...
+Saved gap_feature_importance.png
+Saved gap_classification.png

@@ -1,4 +1,4 @@
-the trajectories used herein were directly pulled and transformed from the following publication:
+the trajectories (charged salt) used herein were directly pulled and transformed from the following publication:
 
 
 

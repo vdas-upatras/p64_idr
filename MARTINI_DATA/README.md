@@ -1,4 +1,4 @@
-the trajectories herein are directly pulled and transformed from the following publication:
+the trajectories used herein were directly pulled and transformed from the following publication:
 
 
 

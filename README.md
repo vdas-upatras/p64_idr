@@ -4,3 +4,5 @@ The code used for the analysis is on IDRML_analysis.ipynb, the Machine Learning 
 
 
 opt_conf folder contains the structures of the p64/ rev-p64 peptides.
+
+the code with registration along with the peptide optimizer is on /registration_on
